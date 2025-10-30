@@ -17,9 +17,8 @@ x_train_scaled
 scaler.fit_transform(X_train)
 x_test_scaled = scaler.transform(x_test)
 
-xgb_model
--
-XGBRegressor(n estimators-100, learning rate-0.1, max depth-3, random state-42, objective='reg:squarederror") xgb_model.fit(x_train_scaled, y_train)
+xgb_model-XGBRegressor(n estimators-100, learning rate-0.1, max depth-3, random state-42, objective='reg:squarederror") 
+xgb_model.fit(x_train_scaled, y_train)
 y_pred_xgb = xgb_model.predict(x_test_scaled)
 def evaluate model (y true, y pred, model name):
 print (f" (model_name) Performance:")
